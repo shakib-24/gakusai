@@ -1,0 +1,498 @@
+/* =========================================
+   1. RESET & BASE STYLES
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* =========================================
+   2. REUSABLE COMPONENTS
+   ========================================= */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section {
+  padding: 100px 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #ffffff;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background: #3b82f6;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: transparent;
+  color: #3b82f6;
+  border: 2px solid #3b82f6;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 99; 
+  cursor: pointer;
+}
+
+.cta-btn--hero {
+  background: #3b82f6;
+  color: white !important;
+}
+
+.cta-btn:hover {
+  background: #3b82f6;
+  color: white !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+/* =========================================
+   3. NAVBAR
+   ========================================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+.logo {
+  color: #7C3AED;
+  font-weight: 700;
+}
+
+/* DESKTOP MENU */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5e1;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #3b82f6;
+}
+
+/* HAMBURGER ICON */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================================
+   4. HERO SECTION
+   ========================================= */
+#hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+  padding-top: 80px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.text-color-main {
+  color: #3b82f6;
+}
+
+/* =========================================
+   5. ABOUT SECTION
+   ========================================= */
+.about-wrapper {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-wrapper__image {
+  flex: 1;
+}
+
+.about-wrapper__image img {
+  width: 100%;
+  max-width: 350px;   /* ADD THIS */
+  height: auto;       /* ADD THIS */
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.education {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #fff;
+  scroll-margin-top: 100px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+.edu-container {
+  max-width: 900px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.edu-card {
+  display: flex;
+  gap: 20px;
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.edu-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  border-color: #38bdf8;
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+}
+
+.edu-icon {
+  font-size: 2rem;
+  background: #38bdf8;
+  color: #0f172a;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.edu-content h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.edu-place {
+  display: block;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.edu-year {
+  display: block;
+  font-size: 0.85rem;
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.edu-content p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #cbd5f5;
+}
+
+
+
+.about-wrapper__info {
+  flex: 1;
+}
+
+/* =========================================
+   6. PROJECTS SECTION (FIXED LAYOUT)
+   ========================================= */
+.project-wrapper .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 120px;
+}
+
+.project-wrapper__text {
+  flex: 0 0 45%;
+  text-align: left;
+}
+
+.project-wrapper__text-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #3b82f6;
+}
+
+.project-wrapper__image {
+  flex: 0 0 50%;
+}
+
+.project-wrapper__image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s ease;
+}
+
+.project-wrapper__image img:hover {
+  transform: scale(1.02);
+}
+
+/* =========================================
+   7. CONTACT & FOOTER
+   ========================================= */
+#contact {
+  background: #111827;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  padding: 60px 0;
+  background: #020617;
+}
+
+.social-links {
+  margin-bottom: 30px;
+}
+
+.social-links a {
+  margin: 0 20px;
+  color: #64748b;
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #3b82f6;
+}
+
+/* =========================================
+   8. RESPONSIVE DESIGN & NAVBAR FIX
+   ========================================= */
+@media (max-width: 991px) {
+  /* Hamburger Display */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Mobile Menu Styling */
+  .nav-links {
+    display: none; /* Initially hidden */
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    background: #0f172a;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* JS class to show menu */
+  .nav-links.active {
+    display: flex !important;
+  }
+
+  .nav-links li {
+    padding: 15px 0;
+  }
+
+  .project-wrapper .row {
+    flex-direction: column !important;
+    text-align: center;
+  }
+  
+  .project-wrapper__text, .project-wrapper__image {
+    flex: 0 0 100%;
+  }
+
+  .project-wrapper__text {
+    margin-bottom: 40px;
+  }
+
+  .about-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+}
+/* =========================================
+   7. CONTACT SECTION STYLING (New Update)
+   ========================================= */
+#contact {
+    background:linear-gradient(135deg,#020617,#0f172a);
+}
+
+.section-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 40px;
+    align-items: flex-start;
+}
+
+.contact-info-list {
+    list-style: none;
+    flex: 1;
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.3s ease;
+}
+
+.contact-info i {
+    font-size: 18px;
+    color: #3b82f6;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(59, 130, 246, 0.15);
+    border-radius: 8px;
+}
+
+.contact-info p {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/* hover effect */
+.contact-info:hover {
+    transform: translateX(6px);
+    background: rgba(59, 130, 246, 0.15);
+}
+
+/* CONTACT FORM */
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 15px;
+    background: #020617;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+.form-input::placeholder {
+    color: #94a3b8;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.3);
+}
+
+textarea.form-input {
+    height: 150px;
+    resize: none;
+}
+
+.submit-button {
+    background: #3b82f6;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+}
+
+/* RESPONSIVE CONTACT (For Mobile) */
+@media (max-width: 768px) {
+    .section-content {
+        flex-direction: column;
+    }
+
+    .contact-info-list,
+    .contact-form {
+        flex: 0 0 100%;
+    }
+}
+
+
+
